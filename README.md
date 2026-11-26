@@ -162,7 +162,7 @@ UTC.
 
 ## Licence
 
-MIT (`LICENSE`), covering the code and the studies' records and saved outputs.
+MIT (`LICENSE`), covering the code and the studies' records and saved outputs. Model weights, tokenisers and packages are not included and keep their own licences.
 
 ## Study codes
 
